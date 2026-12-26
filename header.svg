@@ -20,7 +20,7 @@
 <line x1="0" y1="50" x2="900" y2="50" stroke="#1f2a37"/>
 <text x="40" y="92" class="m l a" font-size="16" fill="#34d399">$ whoami</text>
 <text x="40" y="162" class="n l b">SHYAMAL MANDAL</text>
-<text x="42" y="200" class="m l c" font-size="18" fill="#fbbf24">BCA Student  /  Web Developer  /  Programmer</text>
+<text x="42" y="200" class="m l c" font-size="18" fill="#fbbf24"> IT  /  Web Developer  /  Programmer</text>
 <text x="40" y="250" class="m l d" font-size="16" fill="#34d399">$ ./build --learn --ship<tspan class="cur"> █</tspan></text>
 <path class="flow" d="M40 290 H640 L680 250 H730" fill="none" stroke="#34d399" stroke-width="2"/>
 <path class="flow" d="M730 250 V120 H800 M730 180 H830 M730 250 H840" fill="none" stroke="#fbbf24" stroke-width="2"/>
